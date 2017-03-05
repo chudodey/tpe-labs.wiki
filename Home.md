@@ -12,3 +12,5 @@ File -> Settings -> Packages -> Spell Check -> Locales -> Добавить: "en-
 
 Для включения отображения Markdown:
 Packages -> MardDown Preview или Alt+Ctrl+M
+
+Печать из GitHub в PDF https://gitprint.com/
